@@ -1,0 +1,8 @@
+﻿pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+imbalanced-learn
+# Se você usou o Jupyter Notebook, adicione:
+jupyter
